@@ -1,10 +1,12 @@
 import { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Panel, Group, Separator } from 'react-resizable-panels';
 import { ChevronDown, Shuffle, Loader2 } from 'lucide-react';
-import EditorPanel from './EditorPanel';
+import EditorPanel from './Editorpanel';
 import ProblemPanel from './ProblemPanel';
 
 export default function CodingPage() {
+  const navigate = useNavigate();
   const [problems, setProblems] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
